@@ -24,10 +24,11 @@
         "noFallthroughCasesInSwitch": true,
 
         "paths": {
-            "@/*": ["./src/*"]
+            "@/*": ["./src/*"],
+            "@root/*": ["./*"]
         },
 
         "types": ["vite/client"]
     },
-    "include": ["src"]
+    "include": ["src", "appConfig.ts"]
 }
