@@ -3,8 +3,12 @@ import { useEffect, useState } from 'react';
 import { appConfig } from '@root/appConfig';
 
 const {
+    // force
     forceInitialPhase,
+    // phase
     initialPhase,
+
+    // timer
     loadingTimeMs,
     introTimeMs,
     fadeOutTimeMs,
@@ -81,8 +85,9 @@ export default function usePageLoader() {
         };
     }, [pageLoaderPhase]);
 
+    // return
     return {
-        isPageLoaderVisible,
         pageLoaderPhase,
+        isPageLoaderVisible,
     };
 }

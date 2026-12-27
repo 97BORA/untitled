@@ -1,5 +1,7 @@
 export {};
 
 declare global {
-    // global
+    interface Window {
+        __initialLoaderTimerIds?: number;
+    }
 }
