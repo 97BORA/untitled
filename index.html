@@ -6,18 +6,6 @@
         <title>untitled</title>
     </head>
     <body>
-        <!-- pageLoader -->
-        <div id="initial-loader" class="initial-loader"></div>
-
-        <script>
-            window.__initialLoaderTimerId = window.setTimeout(() => {
-                document
-                    .getElementById('initial-loader')
-                    ?.classList.add('initial-loader--visible');
-            }, 300);
-        </script>
-
-        <!-- root -->
         <div id="root"></div>
         <script type="module" src="/src/main.tsx"></script>
     </body>
